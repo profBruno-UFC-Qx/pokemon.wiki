@@ -1,13 +1,15 @@
 ### Ideias
 
+- [ ] Classe Pokemon
+* Atributos: nome, apelido, sexo, nivel, hp, numero
+
+* Atributos básicos
+* `enum` para o sexo do pokemon
+
 - [ ] Inventário de pokebolas
 
 * Lista simples ?
 * Atributos do inventário já que os tipos são fixos
-
-- [ ] Inventário 2.0 com diferentes tipos de itens
-
-* HashMap ?
 
 - [ ] Tipos de pokebolas
 
@@ -19,5 +21,11 @@
 * Lista de pokemons vistos
 * Lista de pokemons capturados
 * Quantidade de pokemons capturados
+
+- [ ] Inventário 2.0 com diferentes tipos de itens / Bag
+
+* **Design Pattern Builder** para inicializar o inventário
+* HashMap ?
+
 
 ### Decisões tomadas
