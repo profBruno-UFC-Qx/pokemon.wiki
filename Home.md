@@ -1,12 +1,9 @@
 ### Ideias
 
-- [ ] Classe Pokemon
+- [X] Classe Pokemon
 * Atributos: nome, apelido, sexo, nivel, hp, numero
 
-* Atributos básicos
-* `enum` para o sexo do pokemon
-
-- [ ] Inventário de pokebolas
+- [X] Inventário de pokebolas
 
 * Lista simples ?
 * Atributos do inventário já que os tipos são fixos
@@ -29,3 +26,12 @@
 
 
 ### Decisões tomadas
+
+- Classe Pokemon
+  - v0.0.3 = nome, apelido, sexo(`enum`), nivel
+
+- Inventário de pokebolas
+  - v0.0.3 = Lista simples (10 itens fixos sem possibilidade de adicionar mais durante o jogo)
+
+- Tipos de pokebolas
+  - v0.0.3 = Pokebolas modeladas com herança
