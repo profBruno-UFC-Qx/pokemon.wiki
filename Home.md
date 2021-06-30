@@ -18,12 +18,20 @@
 * Lista de pokemons vistos
 * Lista de pokemons capturados
 * Quantidade de pokemons capturados
+* Usar interfaces para notificar a pokedex sobre pokemons vistos/capturados
 
 - [ ] Inventário 2.0 com diferentes tipos de itens / Bag
 
 * **Design Pattern Builder** para inicializar o inventário
 * HashMap ?
+* Tipos de itens de acordo com o momento em que podem ser usados ? (Interfaces) ?
+  * Itens que podem ser usados nas batalhas x itens que podem ser usados em qualquer momento
 
+- [ ] Máquina de estados para modelar os estados do jogo
+
+* Modo mapa e modo de batalha
+* Máquina de estados interno ao modo batalha
+* Interface para definir a especificação dos estados
 
 ### Decisões tomadas
 
