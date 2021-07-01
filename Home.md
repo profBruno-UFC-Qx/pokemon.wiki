@@ -33,6 +33,12 @@
 * Máquina de estados interno ao modo batalha
 * Interface para definir a especificação dos estados
 
+- [ ] Mapa
+
+* Adicionar outros atores
+* Implementar movimentação de atores não controlados pelo jogador
+* Atualizar função de renderizar para que diversos objetos sejam mostrados no mapa
+
 ### Decisões tomadas
 
 - Classe Pokemon
