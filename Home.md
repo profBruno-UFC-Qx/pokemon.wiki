@@ -14,7 +14,7 @@
 - [X] Pokedex
   - [X] Lista de pokemons vistos
   - [X] Lista de pokemons capturados
-  - [ ] Quantidade de pokemons capturados
+  - [X] Quantidade de pokemons capturados
   - [X] Usar interfaces para notificar a pokedex sobre pokemons vistos/capturados
 
 - [ ] Inventário 2.0 com diferentes tipos de itens / Bag
@@ -60,6 +60,8 @@
 - Pokedex
   - v0.0.5 = Utilizando interface e o padrão observer, o estado de batalha notifica a Pokédex do treinador sobre pokemons vistos e capturados.
     - Funcionalidades: Pokemons vistos e Pokemons capturados
+  - v0.0.6 = List, Set e HashSet utilizados
+    - Funcionalidade de mostrar quantos Pokemons por especie foram capturados incluída
 
 - Treinador
   - v0.0.5 = Inicialmente possui os atributos que determinam sua localização no mapa e um atributo do tipo pokedex
